@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta name="viewport" content="width=device--width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dar Alarkan (DRC) Corporate Overview</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
@@ -27,6 +28,45 @@
                 height: 400px;
             }
         }
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                color: #000000 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            header, footer, main, section {
+                page-break-inside: avoid;
+            }
+            .container {
+                padding: 0 !important;
+                margin: 0 !important;
+                width: 100%;
+                max-width: 100%;
+            }
+            .shadow-xl, .shadow-lg {
+                box-shadow: none !important;
+            }
+            .bg-white, .bg-gray-100 {
+                border: 1px solid #e2e8f0;
+            }
+             .bg-white, .bg-gray-100, .bg-\[\#EBF8FE\], .bg-\[\#90E0EF\], body.bg-\[\#CAF0F8\] {
+                background-color: #ffffff !important;
+             }
+            .text-gray-600, .text-\[\#0077B6\] {
+                color: #333333 !important;
+            }
+            .grid {
+                display: block !important;
+            }
+            .grid > * {
+                page-break-inside: avoid;
+                margin-bottom: 1.5rem;
+            }
+            .chart-container {
+                height: 300px !important;
+            }
+        }
     </style>
 </head>
 <body class="bg-[#CAF0F8]">
@@ -35,7 +75,7 @@
 
         <header class="text-center mb-12">
             <h1 class="text-4xl md:text-5xl font-bold text-[#004AAD]">Dar Alarkan Real Estate (Tadawul: 4300)</h1>
-            <p class="text-lg text-[#0077B6] mt-2">A Financial and Strategic Snapshot - September 2025</p>
+            
         </header>
 
         <main class="space-y-8">
@@ -172,9 +212,6 @@
 
         </main>
         
-        <footer class="text-center mt-12 text-sm text-[#0077B6]">
-            <p>Disclaimer: This infographic is for informational purposes only and is based on publicly available data and realistic estimates as of September 2025. It does not constitute financial advice.</p>
-        </footer>
 
     </div>
 
@@ -182,6 +219,8 @@
         document.addEventListener('DOMContentLoaded', () => {
 
             Chart.register(ChartDataLabels);
+
+            const isPrint = window.matchMedia('print').matches;
 
             const brilliantBlues = {
                 primary: '#004AAD',
@@ -227,6 +266,7 @@
             const defaultChartOptions = {
                 responsive: true,
                 maintainAspectRatio: false,
+                animation: isPrint ? { duration: 0 } : {},
                 plugins: {
                     legend: {
                         labels: {
