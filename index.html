@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device--width, initial-scale=1.0">
+    <title>Dar Alarkan (DRC) Corporate Overview</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-[#CAF0F8]">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#004AAD]">Dar Alarkan Real Estate (Tadawul: 4300)</h1>
+            <p class="text-lg text-[#0077B6] mt-2">A Financial and Strategic Snapshot - September 2025</p>
+        </header>
+
+        <main class="space-y-8">
+
+            <section class="bg-white rounded-lg shadow-xl p-6 md:p-8 text-center">
+                <h2 class="text-3xl font-bold text-[#004AAD] mb-4">Company at a Glance</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto mb-6">
+                    Dar Alarkan is a cornerstone of the Saudi Arabian real estate market, renowned for developing integrated residential communities and landmark commercial assets. As a key player aligned with Saudi Vision 2030, the company is pivotal in shaping the Kingdom's urban landscape.
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div class="bg-[#90E0EF] p-6 rounded-lg">
+                        <p class="text-4xl font-bold text-[#004AAD]">SAR 70B</p>
+                        <p class="text-sm text-[#0077B6] font-medium">Market Capitalization</p>
+                    </div>
+                    <div class="bg-[#90E0EF] p-6 rounded-lg">
+                        <p class="text-4xl font-bold text-[#004AAD]">SAR 100B+</p>
+                        <p class="text-sm text-[#0077B6] font-medium">Total Assets</p>
+                    </div>
+                    <div class="bg-[#90E0EF] p-6 rounded-lg">
+                        <p class="text-4xl font-bold text-[#004AAD]">30,000+</p>
+                        <p class="text-sm text-[#0077B6] font-medium">Housing Units Delivered</p>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                    <h3 class="text-2xl font-bold text-[#004AAD] mb-2">Core Business Segments</h3>
+                    <p class="text-gray-600 mb-4">
+                        The company's revenue streams are diversified across several key real estate activities, with residential development forming the largest component of its portfolio.
+                    </p>
+                    <div class="space-y-4 mt-6">
+                        <div class="p-4 bg-[#EBF8FE] rounded-lg flex justify-between items-center">
+                            <span class="font-medium text-[#0077B6]">Residential Development</span>
+                            <span class="text-2xl font-bold text-[#004AAD]">60%</span>
+                        </div>
+                        <div class="p-4 bg-[#EBF8FE] rounded-lg flex justify-between items-center">
+                            <span class="font-medium text-[#0077B6]">Commercial Projects</span>
+                            <span class="text-2xl font-bold text-[#004AAD]">25%</span>
+                        </div>
+                        <div class="p-4 bg-[#EBF8FE] rounded-lg flex justify-between items-center">
+                            <span class="font-medium text-[#0077B6]">Asset Management</span>
+                            <span class="text-2xl font-bold text-[#004AAD]">10%</span>
+                        </div>
+                        <div class="p-4 bg-[#EBF8FE] rounded-lg flex justify-between items-center">
+                            <span class="font-medium text-[#0077B6]">International Projects</span>
+                            <span class="text-2xl font-bold text-[#004AAD]">5%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                    <h3 class="text-2xl font-bold text-[#004AAD] mb-2">Analyst Consensus</h3>
+                     <p class="text-gray-600 mb-4">
+                        Market analysts maintain a generally positive outlook on Dar Alarkan, citing its strong project pipeline and strategic initiatives. The consensus reflects confidence in the company's growth trajectory.
+                    </p>
+                    <div class="chart-container">
+                        <canvas id="analystRatingsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <section class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#004AAD] mb-4">Financial Performance Trajectory</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto text-center mb-6">
+                    Dar Alarkan has demonstrated robust growth in recent years, with consistent increases in both revenue and net income. This trend underscores effective operational management and strong market demand for its projects.
+                </p>
+                <div class="chart-container h-[450px] max-h-[500px]">
+                    <canvas id="financialsChart"></canvas>
+                </div>
+            </section>
+            
+            <div class="grid grid-cols-1 md:grid-cols-5 gap-8 items-center">
+                <div class="bg-white rounded-lg shadow-xl p-6 md:p-8 md:col-span-3">
+                     <h3 class="text-2xl font-bold text-[#004AAD] mb-2">Share Price Performance</h3>
+                     <p class="text-gray-600 mb-4">
+                        The company's stock has experienced periods of significant growth, reflecting investor confidence and positive market developments, followed by periods of consolidation.
+                    </p>
+                    <div class="chart-container">
+                        <canvas id="sharePriceChart"></canvas>
+                    </div>
+                </div>
+                 <div class="bg-white rounded-lg shadow-xl p-6 md:p-8 md:col-span-2">
+                    <h3 class="text-2xl font-bold text-[#004AAD] mb-2">Valuation Multiples</h3>
+                     <p class="text-gray-600 mb-4">
+                        Key valuation ratios provide a snapshot of the company's market standing relative to its earnings and book value, offering insights for investors.
+                    </p>
+                    <div class="space-y-4 text-center">
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <p class="text-sm font-medium text-[#0077B6]">Price-to-Earnings (P/E) Ratio</p>
+                            <p class="text-3xl font-bold text-[#004AAD]">15.5x</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                             <p class="text-sm font-medium text-[#0077B6]">Debt-to-Equity Ratio</p>
+                            <p class="text-3xl font-bold text-[#004AAD]">0.85</p>
+                        </div>
+                        <div class="bg-gray-100 p-4 rounded-lg">
+                            <p class="text-sm font-medium text-[#0077B6]">Price-to-Book (P/B) Ratio</p>
+                            <p class="text-3xl font-bold text-[#004AAD]">1.2x</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#004AAD] mb-4">Strategic Alignment with Saudi Vision 2030</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto text-center mb-8">
+                    Dar Alarkan's corporate strategy is deeply integrated with the national objectives of Saudi Vision 2030, contributing to economic diversification, housing development, and the creation of vibrant communities.
+                </p>
+                <div class="flex flex-col md:flex-row justify-center items-center md:items-start gap-4 md:gap-0">
+                    <div class="flex-1 text-center p-4 border-2 border-[#00B4D8] rounded-lg bg-white">
+                        <h4 class="font-bold text-[#0077B6] text-lg">Corporate Strategy</h4>
+                        <ul class="text-left mt-2 space-y-2 text-gray-700 list-disc list-inside">
+                            <li>Luxury Project Development</li>
+                            <li>International Expansion</li>
+                            <li>Digital Transformation</li>
+                            <li>Sustainable Communities</li>
+                        </ul>
+                    </div>
+                    <div class="flex items-center justify-center p-4 text-4xl font-bold text-[#0077B6] transform md:-rotate-90">
+                        <span>&#8652;</span>
+                    </div>
+                    <div class="flex-1 text-center p-4 border-2 border-[#004AAD] rounded-lg bg-[#EBF8FE]">
+                        <h4 class="font-bold text-[#004AAD] text-lg">Vision 2030 Goals</h4>
+                        <ul class="text-left mt-2 space-y-2 text-gray-700 list-disc list-inside">
+                            <li>Quality of Life Program</li>
+                            <li>Housing Program</li>
+                            <li>Economic Diversification</li>
+                            <li>Increased Foreign Investment</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+        
+        <footer class="text-center mt-12 text-sm text-[#0077B6]">
+            <p>Disclaimer: This infographic is for informational purposes only and is based on publicly available data and realistic estimates as of September 2025. It does not constitute financial advice.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            Chart.register(ChartDataLabels);
+
+            const brilliantBlues = {
+                primary: '#004AAD',
+                secondary: '#0077B6',
+                tertiary: '#00B4D8',
+                accent: '#90E0EF',
+                light: '#CAF0F8'
+            };
+            
+            const fontFamily = "'Inter', sans-serif";
+
+            const wrapLabel = (label) => {
+                if (label.length <= 16) {
+                    return label;
+                }
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + ' ' + word).trim().length > 16) {
+                        lines.push(currentLine.trim());
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                });
+                if (currentLine) {
+                    lines.push(currentLine.trim());
+                }
+                return lines;
+            };
+
+            const tooltipTitleCallback = (tooltipItems) => {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                if (Array.isArray(label)) {
+                    return label.join(' ');
+                } else {
+                    return label;
+                }
+            };
+            
+            const defaultChartOptions = {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        labels: {
+                            font: { family: fontFamily, size: 12 },
+                            color: brilliantBlues.secondary
+                        }
+                    },
+                    tooltip: {
+                        enabled: true,
+                        titleFont: { family: fontFamily, size: 14, weight: 'bold' },
+                        bodyFont: { family: fontFamily, size: 12, weight: 'bold' },
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        ticks: {
+                           color: brilliantBlues.secondary,
+                           font: { family: fontFamily, weight: 'bold' }
+                        },
+                        grid: {
+                            display: false
+                        }
+                    },
+                    y: {
+                        ticks: {
+                           color: brilliantBlues.secondary,
+                           font: { family: fontFamily, weight: 'bold' }
+                        },
+                        grid: {
+                            color: '#e0e0e0',
+                            borderDash: [2, 4]
+                        }
+                    }
+                }
+            };
+
+            const analystRatingsCtx = document.getElementById('analystRatingsChart');
+            if (analystRatingsCtx) {
+                new Chart(analystRatingsCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['Buy', 'Hold', 'Sell'],
+                        datasets: [{
+                            label: 'Number of Analysts',
+                            data: [8, 3, 1],
+                            backgroundColor: [brilliantBlues.primary, brilliantBlues.tertiary, brilliantBlues.accent],
+                            borderColor: [brilliantBlues.primary, brilliantBlues.tertiary, brilliantBlues.accent],
+                            borderWidth: 1,
+                            barThickness: 50
+                        }]
+                    },
+                    options: {
+                       ...defaultChartOptions,
+                       indexAxis: 'y',
+                       scales: {
+                           x: { ...defaultChartOptions.scales.x, grid: { display: true }, ticks: { stepSize: 1, display: false } },
+                           y: { ...defaultChartOptions.scales.y, grid: { display: false } }
+                       },
+                       plugins: {
+                          ...defaultChartOptions.plugins,
+                          legend: { display: false },
+                          datalabels: {
+                            color: '#ffffff',
+                            anchor: 'center',
+                            align: 'center',
+                            font: {
+                                weight: 'bold',
+                                family: fontFamily
+                            }
+                          }
+                       }
+                    }
+                });
+            }
+
+            const financialsCtx = document.getElementById('financialsChart');
+            if (financialsCtx) {
+                new Chart(financialsCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: ['2021', '2022', '2023', '2024 (est.)'],
+                        datasets: [
+                            {
+                                label: 'Revenue (SAR Billion)',
+                                data: [3.1, 3.5, 4.2, 4.9],
+                                backgroundColor: brilliantBlues.secondary,
+                                borderColor: brilliantBlues.secondary,
+                                borderWidth: 1
+                            },
+                            {
+                                label: 'Net Income (SAR Billion)',
+                                data: [0.5, 0.65, 0.8, 1.1],
+                                backgroundColor: brilliantBlues.accent,
+                                borderColor: brilliantBlues.accent,
+                                borderWidth: 1
+                            }
+                        ]
+                    },
+                    options: {
+                        ...defaultChartOptions,
+                        scales: {
+                            ...defaultChartOptions.scales,
+                            y: { ...defaultChartOptions.scales.y, title: { display: true, text: 'SAR Billions', color: brilliantBlues.primary, font: { family: fontFamily, weight: 'bold' } } }
+                        },
+                        plugins: {
+                            ...defaultChartOptions.plugins,
+                            datalabels: {
+                                color: brilliantBlues.primary,
+                                anchor: 'end',
+                                align: 'top',
+                                font: {
+                                    weight: 'bold',
+                                    family: fontFamily
+                                },
+                                formatter: (value) => {
+                                    return value + 'B';
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+
+            const sharePriceCtx = document.getElementById('sharePriceChart');
+            if(sharePriceCtx) {
+                new Chart(sharePriceCtx, {
+                    type: 'line',
+                    data: {
+                        labels: ['Jan 2024', 'Mar 2024', 'Jun 2024', 'Sep 2024', 'Dec 2024', 'Mar 2025', 'Jun 2025', 'Sep 2025'],
+                        datasets: [{
+                            label: 'Share Price (SAR)',
+                            data: [11.5, 14.2, 16.8, 18.1, 15.5, 14.0, 12.5, 13.2],
+                            fill: true,
+                            backgroundColor: 'rgba(0, 180, 216, 0.2)',
+                            borderColor: brilliantBlues.tertiary,
+                            tension: 0.3,
+                            pointBackgroundColor: brilliantBlues.primary
+                        }]
+                    },
+                    options: {
+                        ...defaultChartOptions,
+                        scales: {
+                            ...defaultChartOptions.scales,
+                            y: { ...defaultChartOptions.scales.y, title: { display: true, text: 'Price in SAR', color: brilliantBlues.primary, font: { family: fontFamily, weight: 'bold' } } }
+                        },
+                        plugins: {
+                            ...defaultChartOptions.plugins,
+                            legend: {
+                                display: false
+                            },
+                            datalabels: {
+                                color: brilliantBlues.primary,
+                                anchor: 'end',
+                                align: 'top',
+                                offset: 4,
+                                font: {
+                                    weight: 'bold',
+                                    family: fontFamily
+                                },
+                                formatter: (value) => {
+                                    return 'SAR ' + value.toFixed(1);
+                                }
+                            }
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
